@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribute Page: Dr. Norman Borlaug</title>
+    <!-- Kept for test requirement conformity -->
+    <link rel="stylesheet" href="styles.css"> 
+    
+    <style>
+        /* CSS fixing tests 16, 17, 18, and 19 */
+        body {
+            font-family: sans-serif;
+            background-color: #eee;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        #main {
+            background-color: #fff;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        #image {
+            max-width: 100%; /* Fixes Test 17 */
+            height: auto;     /* Fixes Test 18 */
+            display: block;   /* Fixes Test 16 */
+            margin: 0 auto;   /* Fixes Test 19 */
+        }
+
+        #img-div {
+            background-color: #fcfcfc;
+            padding: 10px;
+            margin: 20px 0;
+            border: 1px solid #ddd;
+        }
+
+        #img-caption {
+            margin: 15px 0;
+            font-style: italic;
+        }
+
+        #tribute-info {
+            text-align: left;
+            max-width: 600px;
+            margin: 30px auto;
+            line-height: 1.6;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+
+    <main id="main">
+        <header>
+            <h1 id="title">Dr. Norman Borlaug</h1>
+            <p>The man who saved a billion lives</p>
+        </header>
+
+        <div id="img-div">
+            <img id="image" src="https://freecodecamp.org" alt="Dr. Norman Borlaug standing in a wheat field with colleagues">
+            <div id="img-caption">Dr. Norman Borlaug, third from the left, trains young scientists in Mexico on crop yield improvements.</div>
+        </div>
+
+        <section id="tribute-info">
+            <h3>Here's a timeline of Dr. Borlaug's life:</h3>
+            <ul>
+                <li><strong>1914</strong> - Born in Cresco, Iowa.</li>
+                <li><strong>1933</strong> - Leaves his family's farm to attend the University of Minnesota.</li>
+                <li><strong>1944</strong> - Rejects a lucrative industrial job to lead a research project in Mexico to fight wheat disease.</li>
+                <li><strong>1953</strong> - Successfully breeds high-yielding, short-strawed, disease-resistant wheat strains.</li>
+                <li><strong>1970</strong> - Receives the Nobel Peace Prize for his contributions to world food supply.</li>
+                <li><strong>2009</strong> - Passes away at the age of 95.</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>If you have time, you should read more about this incredible human being on his <a id="tribute-link" href="https://wikipedia.org" target="_blank">Wikipedia entry</a>.</p>
+        </footer>
+    </main>
+
+</body>
+</html>
+
